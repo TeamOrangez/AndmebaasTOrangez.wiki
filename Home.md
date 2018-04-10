@@ -1,1 +1,4 @@
-Welcome to the AndmebaasTOrangez wiki!
+Tere Tulemast, TeamOrangez "Andmebaaside" äppi wiki lehele.
+
+
+
